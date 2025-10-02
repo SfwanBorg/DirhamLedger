@@ -1,0 +1,55 @@
+{
+  "version": "1.0.0",
+  "export_date": "2025-09-20T09:00:00.000Z",
+  "description": "بيانات تجريبية لاختبار دفتر الدرهم - Sample data for DirhamLedger testing",
+  "transactions": [
+    {
+      "id": "inc-1",
+      "date": "2025-09-01",
+      "type": "income",
+      "amount": 3000.00,
+      "currency": "MAD",
+      "description": "الراتب الشهري",
+      "source": "الراتب الشهري",
+      "createdAt": "2025-09-01T08:00:00.000Z"
+    },
+    {
+      "id": "exp-1",
+      "date": "2025-09-03",
+      "type": "expense",
+      "amount": 15.50,
+      "currency": "MAD",
+      "description": "شراء فواكه",
+      "category": "فواكه",
+      "paymentMethod": "cash",
+      "createdAt": "2025-09-03T10:30:00.000Z"
+    },
+    {
+      "id": "exp-2",
+      "date": "2025-09-05",
+      "type": "expense",
+      "amount": 45.00,
+      "currency": "MAD",
+      "description": "شراء لحم",
+      "category": "لحم",
+      "paymentMethod": "cash",
+      "createdAt": "2025-09-05T14:15:00.000Z"
+    },
+    {
+      "id": "exp-3",
+      "date": "2025-09-07",
+      "type": "expense",
+      "amount": 30.00,
+      "currency": "MAD",
+      "description": "شراء ملابس",
+      "category": "ملبس",
+      "paymentMethod": "card",
+      "createdAt": "2025-09-07T16:45:00.000Z"
+    }
+  ],
+  "expected_balance": {
+    "total": 2909.50,
+    "calculation": "3000.00 - (15.50 + 45.00 + 30.00) = 2909.50",
+    "currency": "MAD"
+  }
+}
